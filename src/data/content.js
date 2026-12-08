@@ -1,4 +1,4 @@
-export const brand = { name: 'FRAME11', tagline: 'Your imagination. Our creation.' };
+export const brand = { name: 'NIRVA STUDIOS', tagline: 'Made to be experienced.' };
 export const services = [
  { title:'Personalized AI videos', text:'A one-of-a-kind film shaped around the people, places and details that matter to you.', image:'photo-1470252649378-9c29740c9fa8', tag:'MADE PERSONAL' },
  { title:'Cinematic storytelling', text:'A bigger canvas for your story. Thoughtful direction, striking imagery and a feeling that stays.', image:'photo-1519608487953-e999c86e7455', tag:'A STORY, BEAUTIFULLY TOLD' },

@@ -1,6 +1,6 @@
-# FRAME11
+# NIRVA STUDIOS
 
-A cinematic website for an independent AI-powered video production studio.
+A cinematic website for an independent film, visuals and creative direction studio.
 
 ## Run locally
 
