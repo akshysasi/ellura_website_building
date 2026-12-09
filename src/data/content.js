@@ -1,10 +1,9 @@
 export const brand = { name: 'NIRVA STUDIOS', tagline: 'Made to be experienced.' };
 export const services = [
- { title:'Personalized AI videos', text:'A one-of-a-kind film shaped around the people, places and details that matter to you.', image:'photo-1470252649378-9c29740c9fa8', tag:'MADE PERSONAL' },
- { title:'Cinematic storytelling', text:'A bigger canvas for your story. Thoughtful direction, striking imagery and a feeling that stays.', image:'photo-1519608487953-e999c86e7455', tag:'A STORY, BEAUTIFULLY TOLD' },
- { title:'Social films', text:'Scroll-stopping short-form videos with a distinctive look and a clear point of view.', image:'photo-1516035069371-29a1b244cc32', tag:'MADE TO MOVE' },
- { title:'Moments worth keeping', text:'Turn a milestone, a memory or a heartfelt message into something you can revisit.', image:'photo-1470252649378-9c29740c9fa8', tag:'KEEP THIS MOMENT' },
- { title:'Something entirely yours', text:'Have a wonderfully specific idea? We love finding the right way to bring it to life.', image:'photo-1470225620780-dba8ba36b745', tag:'LET’S MAKE IT' }
+ { title:'Personalised AI video generation', text:'Custom AI-generated videos shaped around your ideas, stories and creative vision.', image:'photo-1470252649378-9c29740c9fa8', tag:'MADE PERSONAL' },
+ { title:'VFX', text:'Polished visual effects that add atmosphere, impact and imagination to every frame.', image:'photo-1519608487953-e999c86e7455', tag:'VISUAL EFFECTS' },
+ { title:'Editing services', text:'Thoughtful pacing, precise cuts and a cinematic finish that bring your footage together.', image:'photo-1516035069371-29a1b244cc32', tag:'CUT WITH CARE' },
+ { title:'Poster making', text:'Striking poster artwork designed to give your film, event or idea a memorable first impression.', image:'photo-1492684223066-81342ee5ff30', tag:'MADE TO BE SEEN' }
 ];
 export const projects = [
  { title:'A world of your own',kind:'Personal stories',category:'Personal',image:'photo-1500530855697-b586d89ba3ee',shape:'wide' },
