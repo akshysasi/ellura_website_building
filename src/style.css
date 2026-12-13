@@ -9,3 +9,5 @@
 .contact-phone{display:inline-block;margin-top:18px;font-size:14px;letter-spacing:.04em;color:#d7d9dd}
 
 .price-plan-name{font:500 20px 'Manrope',sans-serif;margin:18px 0 0}.price-card strong small{font-size:14px;color:#b9b7be}
+
+.price-options{display:grid;gap:14px}.price-options .price-card{padding:24px}.price-options .price-card strong{margin:10px 0}.price-options .price-card p{margin-bottom:14px}
